@@ -2,9 +2,19 @@ Title: The last feedback and presence guide
 Date: 10-27-26
 Category: Blog
 
-Escape the mundane:
+
+I help entrepreneurs: The thing is I usually see founders find an invisible block. 
+
+So that invisible block has an impact on their relationships, cause they commit so much the enterpse. So this miss a lot in the relationship realm. That's common. 
+
+So I would love to do a demo, I would say that you're comments are falling flat with people. How do I know that, right? And It The bands on the Style, of course, son funders are more Peoplerianted by case the most effective founders create a layer and protect themselves. That’s effective, to some degree. But they also want to maximize their impact in social spaces. Not just the rooftop patio. But in the Street right. So why founders would want deeper conversations, right? 
+
+A little bit of depth here and there can create a lot of loyalty. So that's one benefit. 
+
 
 (WARNING: this will save you time, but fasten your seatbelt)
+
+
 
 Your comments, especially in social relationships, are falling flat with people. I saw you. You are distracted because you want a better job, or maybe you already excel in your current one. You're excellent in what you do, even if it's a small task, even if people don't consider it important. It's a job for you and pay the bills and everything good with that. I don't have to teach you how to be in public spaces, how to go out of the house. That's your job. 
 
