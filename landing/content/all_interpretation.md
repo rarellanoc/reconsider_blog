@@ -2,6 +2,13 @@ Title: It was all an interpretation
 Author: Rick Arellano
 Date: 03-17-2026
 
+
+Remember Any Impactful conversation with clients or people at your level, I remember one. I wasn't that involved, but I wasn't with friends, but with Comrades, people that Seek value. and a the same time, don't hide. and don't say the bs or things that friends will say. 
+
+And Sometimes when speaking the most authentic self, say you tell your whole story, right? A long founders story. You know that most people will not care about it. And because they care about the result that you company brings, you know that, but if you went to do that, and then you reveal kind of a little extra.  that would be impactful. I mean, that little extra. the context of speaking about your whole story would has way more impact than the whole story, right? 
+
+
+
 "That, I would love to hear about," He said, when referring to topics they already know, circles that they've already circled. 
 
 In 2023, it was hard to leave out the cool ideas and serious good sounding bites of the program I've already talked about (AMP). But I wasn't ready to fully let go. 
