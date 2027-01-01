@@ -2,6 +2,20 @@ Title: Guys are stuck in first position
 Date: 2026-01-30 08:32
 Category: Blog
 
+
+
+This is like an LSD trip, But if you bear with me, you will find that's super common. And The thing is have you over been in a yo heard the the renaissance they Talk about Vision. Theyey're not talking about the eyes, not talking about the perspective, even if it was reciently invented, They are talking about the vision of a founder for instance, right? 
+
+ But when you try to apply it in real time, like when you're walking down the street, It gets trickier. and One mentor said this, and I took this seriously, he’s telling that most guys in Even young founders are ‘stuck in first position’ that means the only talk about themselves and the only look interactions, a focus is on themselves, in the quality of the gaze, right? 
+
+They look, but only to check how they are been seen. The fun part of the story is that you can learn how to switch that and to put attention in the other person. 
+
+The problem is you can't do this fully because if you do this fully, you will be in our a reverse position that means that i's not longer Your vision, but someone else’s, or you're trying to cope with someone else’s vision. 
+ And that's can only last a few seconds. 
+
+
+## the story
+
 I went to say hello in public. I felt some chills realizing this before going out. I got a bye bye, and my response was louder than I would like it to be. 
 
 Let's break this down. 
